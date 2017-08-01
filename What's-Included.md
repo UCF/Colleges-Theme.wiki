@@ -1,5 +1,3 @@
-# What's Included
-
 Unlike most of UCF Marketing's previous WordPress themes, the Colleges Theme more closely follows the WordPress standard of separation of content and presentation--meaning that the Colleges Theme is not bundled with post types, taxonomies, or shortcodes.  Instead, the theme is designed to be compatible with external plugins which provide any desired data definitions and/or functionality.
 
 
