@@ -16,7 +16,6 @@ The Colleges Theme comes with the following:
 - Play/pause buttons for header videos with cookies to remember user settings
 
 ### Customizer Options
-- Cloud.Typography font project support
 - Google Webmaster Verification
 - Google Analytics
 - UCF application URLs for undergraduate and graduate programs
